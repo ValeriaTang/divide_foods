@@ -1,3 +1,4 @@
+# マウスの押下・移動・離上を取得
 import math
 import pygame as pg
 
