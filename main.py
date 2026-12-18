@@ -2,13 +2,9 @@
 import asyncio
 import pygame as pg
 
-from pizza import (
-    DISP_W,
-    DISP_H,
-    BACKGROUND,
-    generate_toppings,
-    draw_pizza,
-)
+from config import DISP_W, DISP_H, BACKGROUND
+from objects.pizza import draw_pizza
+from objects.toppings import generate_toppings
 
 
 async def main():
