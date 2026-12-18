@@ -1,4 +1,3 @@
-
 import asyncio
 import pygame as pg
 
